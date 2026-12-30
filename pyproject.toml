@@ -1,6 +1,6 @@
 [project]
 name = "workflow-dispatcher"
-version = "0.1.1"
+version = "0.1.2"
 description = "Dispatch queued JSON instructions from external apps to switch the model, optional CLIP, prompt, and image output settings in a running ComfyUI workflow."
 license = { file = "LICENSE" }
 readme = "README.md"
@@ -15,3 +15,4 @@ Documentation = "https://github.com/ruminar/ComfyUI-WorkflowDispatcher/blob/main
 [tool.comfy]
 PublisherId = "ruminar"
 DisplayName = "Workflow Dispatcher"
+Icon = "https://raw.githubusercontent.com/ruminar/ComfyUI-WorkflowDispatcher/main/icon.png"
