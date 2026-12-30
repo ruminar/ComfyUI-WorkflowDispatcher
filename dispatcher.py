@@ -54,7 +54,7 @@ def _join_prompt(prompt, lora_prompt):
 
 
 class WorkflowDispatcher:
-    CATEGORY = "utils/Workflow Dispatcher"
+    CATEGORY = "Workflow Dispatcher"
     FUNCTION = "dispatch"
     RETURN_TYPES = ("MODEL", "CLIP", "STRING", "STRING", "STRING")
     RETURN_NAMES = ("model", "clip", "prompt", "output_folder", "filename")
